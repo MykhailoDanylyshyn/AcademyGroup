@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AcademyGroup/AcademyGroup.csproj" />
+  <Project Path="AcademyGroupLibrary/AcademyGroupLibrary.csproj" Id="c72650f8-457f-46e1-b196-26f372d44dd1" />
+</Solution>
